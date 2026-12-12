@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3b73,100:2563eb&height=180&section=header&text=Mehmet%20G%C3%B6kdeniz&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Mobile%20%26%20Backend%20Developer&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Mehmet Gökdeniz Banner" />
+<h1>Mehmet Gökdeniz</h1>
 
-<!-- Typing Subtitle -->
+<p><strong>Software Engineer • Mobile & Backend Developer</strong></p>
+
 <a href="https://github.com/mehmetgokdeniz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Flutter+%26+Android+(Kotlin+%2F+Compose+%2F+NDK)+Engineer;Building+Cross-Platform+Mobile+Apps+%26+Scalable+Backends;Real-Time+Streaming%2C+AI+Pipelines+%26+Cloud+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Flutter+%26+Android+(Kotlin+%2F+Compose+%2F+NDK)+Engineer;Building+Cross-Platform+Mobile+Apps+%26+Scalable+Backends;Real-Time+Streaming%2C+AI+Pipelines+%26+Cloud+Architecture" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,7 +18,7 @@
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 I am a **Software Engineer** based in Gaziantep, Türkiye, focused on building fast, clean, and reliable **mobile applications** and **backend systems**.
 
@@ -28,33 +28,34 @@ I am a **Software Engineer** based in Gaziantep, Türkiye, focused on building f
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-<div align="center">
-
-**Mobile & Cross-Platform**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android%20NDK%20%2F%20C%2B%2B17-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-
-**Backend, Cloud & DevOps**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Mobile & Cross-Platform</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+      <img src="https://img.shields.io/badge/Android%20NDK%20%2F%20C%2B%2B17-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android NDK" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Backend, Cloud & DevOps</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
@@ -66,7 +67,7 @@ I am a **Software Engineer** based in Gaziantep, Türkiye, focused on building f
 
 ---
 
-### 📊 GitHub Activity & Stats
+## 📊 GitHub Activity & Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mehmetgokdeniz&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
@@ -83,10 +84,4 @@ I am a **Software Engineer** based in Gaziantep, Türkiye, focused on building f
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehmetgokdeniz&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1f3b73,100:0d1117&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
